@@ -1,0 +1,172 @@
+body{
+    background:linear-gradient(135deg, #a8edea, #fed6e3);
+}
+
+
+
+/*@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&display=swap');*/
+
+#mainheading {
+    font-family: 'Poppins', sans-serif;
+    font-size: 38px;
+    font-weight: 700;
+    color: #4CAF50; /* green accent */
+    text-align: center;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+
+    /* Animation */
+    opacity: 0;
+    transform: translateY(-20px);
+    animation: fadeSlideDown 0.8s ease-out forwards;
+}
+
+/* Keyframes for animation */
+@keyframes fadeSlideDown {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+#form,
+#transactions {
+    background-color: #ffffff;
+    padding: 20px 25px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 80%;
+    max-width: 800px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+}
+#totalamount {
+    background-color: #f0fff4; 
+    border-left: 5px solid #4CAF50;
+}
+
+#addtransactions{
+    background-color:aquamarine;
+    color: darkgreen;
+    font-size: medium;
+    padding: 5px 3px;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 10px;
+    box-shadow: none;
+    border: 1px solid #4CAF50;
+    margin-bottom: 20px;
+}
+#description,#amount{
+    color: #b0b0b0;
+    font-size: 14px;
+    margin-bottom: 20px;
+
+
+}
+#description:hover{
+     border-color: #4CAF50;
+
+
+}
+#amount:hover{
+     border-color: #4CAF50;
+}
+
+
+
+#typelabel {
+    color: #4CAF50;  
+    font-weight: 600;
+    font-size: 14px;
+}
+#type {
+    color:green;
+}
+
+#add{
+    background-color:white;
+    color:#4CAF50;
+    border-color:#b0b0b0;
+    
+}
+
+#transactions
+h2{
+    color:darkgreen;
+    background-color: antiquewhite;
+    text-align: center;
+    padding:5px;
+    border-radius:5px;
+    box-shadow: #b0b0b0;
+    border:1px solid black;
+
+}
+
+
+
+table {
+   
+    border-collapse: separate;
+     border-spacing: 2px 1px;
+}
+
+th, td {
+    padding: 2px 5px;
+}
+th {
+    background-color: #f5f5f5;
+    border-radius: 6px;
+}
+
+
+.transaction {
+    color: burlywood;
+    font-size: larger;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
+}
+
+#transaction-list{
+    color: chartreuse;
+}
+
+#detail{
+    color: #4caf50;
+    
+
+}
+#details{
+    color:burlywood;
+
+}
+#totalsaved{
+    color:yellowgreen;
+}
+#totalexpense{
+    color:yellowgreen;
+}
+#total{
+    color:yellowgreen;
+}
+
+#remove{
+    
+    background-color:#4CAF50;
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 10px auto;
+    display: block;
+}
+
+#remove:hover{
+    background-color:lightgreen;
+
+}
+
+#removes{
+    text-align: center;
+    margin: 20px auto;
+}

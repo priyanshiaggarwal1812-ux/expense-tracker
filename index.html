@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1 id="mainheading">EXPENSE TRACKER</h1>
+    <p id="addtransactions"> Add Transactions</p>
+    <div id="form">
+        <form id="transactionform">
+        <input type="text" id="description" placeholder="Description" required>
+        <input type="number" id="amount" placeholder="Amount" required>
+        <label for="type" id="typelabel">Type:</label>
+     <select id="type">
+    <option value="income">Income</option>
+    <option value="expense">Expense</option>
+    
+      </select>
+     <button id="add" type="submit">Add Transactions</button>
+      </form>
+    </div>
+    
+<section id="transactions">
+    <h2>Transactions List</h2>
+    <table>
+        <thead>
+            <tr>
+                <th class="transaction">#</th>
+                <th class="transaction">Description</th>
+                <th class="transaction">Amount</th>
+                <th class="transaction">Type</th>
+                <th class="transaction">Actions</th>
+            </tr>
+        </thead>
+        <tbody id="transaction-list">
+            
+        </tbody>
+    </table>
+</section>
+
+<section id="removes">
+    <button id="remove">Remove All Transactions</button>
+</section>
+
+<section id="totalamount">
+    <h3 id="detail">Details</h3>
+    <div id="details">
+        <p>Total saved: <span id="totalsaved">0</span></p>
+        <p>Total expense: <span id="totalexpense">0</span></p>
+        <p>Total: <span id="total">0</span></p>
+    </div>
+</section>
+<script src="script.js"></script>
+</body>
+</html>
